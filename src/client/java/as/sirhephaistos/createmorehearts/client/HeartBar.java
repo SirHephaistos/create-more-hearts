@@ -15,7 +15,7 @@ import net.minecraft.world.entity.player.Player;
 /**
  * One row of hearts for any max health. Each 20 HP band is a layer: layer 1 is vanilla red, layer k uses tier k-1's
  * colour from textures/gui/hearts.png (18x90: row = tier, full heart at x=0, half at x=9).
- * Poison, wither and freezing fall back to vanilla rendering.
+ * Poison, wither and freezing keep the single row and draw every layer with vanilla's sprite for that state.
  */
 public final class HeartBar {
 	private static final ResourceLocation ICONS = new ResourceLocation("textures/gui/icons.png");
@@ -27,8 +27,15 @@ public final class HeartBar {
 
 	/** Whether the custom bar replaces vanilla for this player this frame. */
 	public static boolean active(Player player) {
-		return HeartsConfig.get().customHeartBar && player.getMaxHealth() > LAYER_HP
-				&& !player.hasEffect(MobEffects.POISON) && !player.hasEffect(MobEffects.WITHER) && !player.isFullyFrozen();
+		return HeartsConfig.get().customHeartBar && player.getMaxHealth() > LAYER_HP;
+	}
+
+	/** u of vanilla's full-heart sprite for the player's state (icons.png), or -1 when no status applies. */
+	private static int statusU(Player player) {
+		if (player.hasEffect(MobEffects.POISON)) return 88;
+		if (player.hasEffect(MobEffects.WITHER)) return 124;
+		if (player.isFullyFrozen()) return 178;
+		return -1;
 	}
 
 	public static void resetSheetCheck() {
@@ -52,6 +59,7 @@ public final class HeartBar {
 		int v = player.level().getLevelData().isHardcore() ? 45 : 0;
 		int fullLayers = health / LAYER_HP;
 		int rem = health % LAYER_HP;
+		int status = statusU(player);
 
 		for (int i = 0; i < 10; i++) {
 			int px = x + i * 8;
@@ -62,8 +70,14 @@ public final class HeartBar {
 			g.blit(ICONS, px, py, highlight ? 25 : 16, v, 9, 9);
 			if (highlight && slotValue(displayHealth, i) > slotValue(health, i))
 				g.blit(ICONS, px, py, 70, v, 9, 9);
-			if (fullLayers >= 1) drawLayer(g, fullLayers, false, px, py, v);
 			int slotHp = Mth.clamp(rem - 2 * i, 0, 2);
+			if (status >= 0) {
+				// Poisoned, withered or frozen: one vanilla status heart per slot, still a single row.
+				if (fullLayers >= 1 || slotHp > 0)
+					g.blit(ICONS, px, py, fullLayers == 0 && slotHp == 1 ? status + 9 : status, v, 9, 9);
+				continue;
+			}
+			if (fullLayers >= 1) drawLayer(g, fullLayers, false, px, py, v);
 			if (slotHp > 0) drawLayer(g, fullLayers + 1, slotHp == 1, px, py, v);
 		}
 
