@@ -13,3 +13,9 @@ A Fabric 1.20.1 Create addon: up to **100 bonus hearts** across 10 tiers, forged
 Requires Fabric API and Create (Fabric) 6. Build: `./gradlew build` (JDK 21, targets Java 17).
 
 License: code under MIT (`LICENSE`); art assets (textures, models, icons) not licensed for reuse (`LICENSE-ASSETS`).
+
+## About AI use
+
+This mod is free and free to use. It was made with AI assistance, code and art alike.
+
+I support everyone using AI to build their own projects, as long as those projects are non-commercial. Once a project becomes commercial and earns money, one of the first things it should do is pay an artist. For a mod, that means having an artist draw its textures and build its 3D models.
