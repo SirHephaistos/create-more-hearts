@@ -33,6 +33,29 @@ public final class HeartsCommand {
 										.executes(ctx -> reset(ctx.getSource(), EntityArgument.getPlayer(ctx, "player")))))));
 	}
 
+	/** Dev environment only: uses and finishes the held item as if the player ate it, for automated tests. */
+	public static void registerDebug() {
+		if (!net.fabricmc.loader.api.FabricLoader.getInstance().isDevelopmentEnvironment()) return;
+		CommandRegistrationCallback.EVENT.register((dispatcher, registryAccess, environment) -> dispatcher.register(
+				Commands.literal("morehearts_debugeat").requires(s -> s.hasPermission(2))
+						.then(Commands.argument("player", EntityArgument.player()).executes(ctx -> {
+							ServerPlayer p = EntityArgument.getPlayer(ctx, "player");
+							net.minecraft.world.item.ItemStack held = p.getMainHandItem();
+							var result = held.use(p.level(), p, net.minecraft.world.InteractionHand.MAIN_HAND);
+							boolean started = p.isUsingItem();
+							if (started) {
+								net.minecraft.world.item.ItemStack after = held.finishUsingItem(p.level(), p);
+								p.setItemInHand(net.minecraft.world.InteractionHand.MAIN_HAND, after);
+								p.stopUsingItem();
+							}
+							String msg = "CMHTEST debugeat " + held.getItem() + " result=" + result.getResult() + " ate=" + started
+									+ " hearts=" + java.util.Arrays.toString(Hearts.of(p)) + " max=" + p.getMaxHealth() + " hp=" + p.getHealth();
+							as.sirhephaistos.createmorehearts.CreateMoreHearts.LOGGER.info(msg);
+							ctx.getSource().sendSuccess(() -> Component.literal(msg), false);
+							return started ? 1 : 0;
+						}))));
+	}
+
 	private static int get(CommandSourceStack source, ServerPlayer player) {
 		MutableComponent msg = Component.translatable("command.createmorehearts.get", player.getDisplayName(), Hearts.total(player),
 				(int) player.getMaxHealth());

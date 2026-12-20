@@ -50,24 +50,19 @@ for name, c in TIERS:
 heart_img(32, (110, 40, 50), broken=True).save(os.path.join(A, 'textures', 'item', 'broken_heart.png'))
 w(os.path.join(A, 'models', 'item', 'broken_heart.json'), {"parent": "item/generated", "textures": {"layer0": "createmorehearts:item/broken_heart"}})
 
-# GUI sheet 18x90: row = tier, full at x=0, half at x=9
+# GUI sheet 18x90: row = tier, full at x=0, half at x=9. Fill only the interior so the
+# vanilla container outline drawn underneath stays visible (same footprint as vanilla's heart sprites).
+INNER = [".........", "..##.##..", ".#######.", ".#######.", ".#######.", "..#####..", "...###...", "....#....", "........."]
 sheet = Image.new('RGBA', (18, 90), (0, 0, 0, 0))
 for i, (_, c) in enumerate(TIERS):
-    h = heart_img(9, rgb(c))
-    # 9px: outline would eat everything; draw a flat 9x9 heart instead
-    h = Image.new('RGBA', (9, 9), (0, 0, 0, 0)); hp = h.load()
-    for y, row in enumerate(HEART9):
-        for x, ch in enumerate(row):
-            if ch == '#':
+    for half in (0, 1):
+        for y, row in enumerate(INNER):
+            for x, ch in enumerate(row):
+                if ch != '#' or (half and x > 4): continue
                 col = rgb(c)
-                if (y == 1 and x in (2, 3)) or (y == 2 and x == 2): col = shade(col, 1.5)
-                elif y >= 5: col = shade(col, 0.8)
-                hp[x, y] = col + (255,)
-    sheet.paste(h, (0, i * 9))
-    half = h.copy(); hp2 = half.load()
-    for y in range(9):
-        for x in range(5, 9): hp2[x, y] = (0, 0, 0, 0)
-    sheet.paste(half, (9, i * 9))
+                if (y == 2 and x == 2) or (y == 1 and x in (2, 5)): col = tuple(min(255, v + 90) for v in col)
+                elif x == 1 or x == 7 or y >= 5: col = shade(col, 0.72)
+                sheet.putpixel((half * 9 + x, i * 9 + y), col + (255,))
 os.makedirs(os.path.join(A, 'textures', 'gui'), exist_ok=True)
 sheet.save(os.path.join(A, 'textures', 'gui', 'hearts.png'))
 

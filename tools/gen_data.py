@@ -89,6 +89,7 @@ en = {
     "goggles.createmorehearts.heat.seething": "Seething",
     "goggles.createmorehearts.tank_empty": "Liquid Experience",
     "emi.category.createmorehearts.heart_forging": "Heart Forging",
+    "tag.item.createmorehearts.hearts": "Hearts",
     "emi.createmorehearts.forging_info": "%s or better, %s s",
 }
 fr = {
@@ -122,6 +123,7 @@ fr = {
     "goggles.createmorehearts.heat.seething": "bouillonnant",
     "goggles.createmorehearts.tank_empty": "Expérience liquide",
     "emi.category.createmorehearts.heart_forging": "Forgeage de cœurs",
+    "tag.item.createmorehearts.hearts": "Cœurs",
     "emi.createmorehearts.forging_info": "%s ou mieux, %s s",
 }
 for h, e, f in zip(HEARTS, EN_NAMES, FR_NAMES):

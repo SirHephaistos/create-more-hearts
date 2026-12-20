@@ -31,6 +31,7 @@ public class CreateMoreHearts implements ModInitializer {
 		HeartEvents.register();
 		HeartLoot.register();
 		HeartsCommand.register();
+		HeartsCommand.registerDebug();
 		LOGGER.info("Create More Hearts: forges are warm.");
 	}
 }
