@@ -1,0 +1,15 @@
+{
+  "replace": false,
+  "values": [
+    "createmorehearts:copper_heart",
+    "createmorehearts:iron_heart",
+    "createmorehearts:golden_heart",
+    "createmorehearts:brass_heart",
+    "createmorehearts:emerald_heart",
+    "createmorehearts:diamond_heart",
+    "createmorehearts:blaze_heart",
+    "createmorehearts:netherite_heart",
+    "createmorehearts:echo_heart",
+    "createmorehearts:stellar_heart"
+  ]
+}

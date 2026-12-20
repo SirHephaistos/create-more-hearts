@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "createmorehearts:block/stellar_forge/block"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+	"schemaVersion": 1,
+	"id": "createmorehearts",
+	"version": "${version}",
+	"name": "Create More Hearts",
+	"description": "Forge ten tiers of hearts with Create machinery and eat them for permanent extra health, shown as coloured layers on a single heart row.",
+	"authors": [
+		"SirHephaistos"
+	],
+	"contact": {
+		"sources": "https://github.com/SirHephaistos/createmorehearts"
+	},
+	"license": "MIT",
+	"icon": "assets/createmorehearts/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"as.sirhephaistos.createmorehearts.CreateMoreHearts"
+		],
+		"client": [
+			"as.sirhephaistos.createmorehearts.client.CreateMoreHeartsClient"
+		],
+		"emi": [
+			"as.sirhephaistos.createmorehearts.client.compat.CmhEmiPlugin"
+		]
+	},
+	"mixins": [
+		"createmorehearts.mixins.json",
+		{
+			"config": "createmorehearts.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.15.0",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*",
+		"create": ">=6.0.0"
+	},
+	"suggests": {
+		"emi": "*",
+		"create_enchantment_industry": "*"
+	}
+}

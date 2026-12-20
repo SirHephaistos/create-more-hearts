@@ -1,0 +1,40 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "create_enchantment_industry"
+      ]
+    }
+  ],
+  "type": "createmorehearts:heart_forging",
+  "min_forge": 3,
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "createmorehearts:blaze_heart"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:netherite_ingot"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:enchanted_golden_apple"
+      },
+      "count": 1
+    }
+  ],
+  "processing_time": 800,
+  "result": {
+    "item": "createmorehearts:netherite_heart"
+  },
+  "fluid": {
+    "fluid": "create_enchantment_industry:experience",
+    "amount": 500
+  }
+}

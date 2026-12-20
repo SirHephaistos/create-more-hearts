@@ -1,0 +1,28 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "pattern": [
+    " ENE ",
+    "ONONO",
+    "NOFON",
+    "ONONO",
+    " ENE "
+  ],
+  "key": {
+    "E": {
+      "item": "minecraft:echo_shard"
+    },
+    "N": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "O": {
+      "item": "minecraft:crying_obsidian"
+    },
+    "F": {
+      "item": "createmorehearts:sanguine_forge"
+    }
+  },
+  "result": {
+    "item": "createmorehearts:stellar_forge"
+  }
+}

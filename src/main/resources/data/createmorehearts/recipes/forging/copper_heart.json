@@ -1,0 +1,28 @@
+{
+  "type": "createmorehearts:heart_forging",
+  "min_forge": 1,
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "minecraft:copper_ingot"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:apple"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:redstone"
+      },
+      "count": 2
+    }
+  ],
+  "processing_time": 100,
+  "result": {
+    "item": "createmorehearts:copper_heart"
+  }
+}

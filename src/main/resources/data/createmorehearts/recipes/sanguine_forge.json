@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "BPB",
+    "PFP",
+    "BPB"
+  ],
+  "key": {
+    "B": {
+      "item": "create:brass_casing"
+    },
+    "P": {
+      "item": "create:precision_mechanism"
+    },
+    "F": {
+      "item": "createmorehearts:heart_forge"
+    }
+  },
+  "result": {
+    "item": "createmorehearts:sanguine_forge"
+  }
+}

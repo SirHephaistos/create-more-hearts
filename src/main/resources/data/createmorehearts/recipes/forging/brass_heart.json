@@ -1,0 +1,28 @@
+{
+  "type": "createmorehearts:heart_forging",
+  "min_forge": 2,
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "createmorehearts:golden_heart"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "create:brass_sheet"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "create:precision_mechanism"
+      },
+      "count": 1
+    }
+  ],
+  "processing_time": 300,
+  "result": {
+    "item": "createmorehearts:brass_heart"
+  }
+}

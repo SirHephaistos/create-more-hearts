@@ -1,0 +1,28 @@
+{
+  "type": "createmorehearts:heart_forging",
+  "min_forge": 2,
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "createmorehearts:diamond_heart"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:blaze_rod"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:magma_cream"
+      },
+      "count": 1
+    }
+  ],
+  "processing_time": 600,
+  "result": {
+    "item": "createmorehearts:blaze_heart"
+  }
+}

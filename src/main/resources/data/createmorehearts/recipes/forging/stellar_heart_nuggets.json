@@ -1,0 +1,45 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:not",
+      "value": {
+        "condition": "fabric:all_mods_loaded",
+        "values": [
+          "create_enchantment_industry"
+        ]
+      }
+    }
+  ],
+  "type": "createmorehearts:heart_forging",
+  "min_forge": 3,
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "createmorehearts:echo_heart"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:nether_star"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:dragon_breath"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "create:experience_nugget"
+      },
+      "count": 8
+    }
+  ],
+  "processing_time": 1200,
+  "result": {
+    "item": "createmorehearts:stellar_heart"
+  }
+}

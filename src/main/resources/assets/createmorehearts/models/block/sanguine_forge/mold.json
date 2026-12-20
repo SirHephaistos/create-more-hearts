@@ -1,0 +1,149 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "casing": "create:block/brass_casing",
+    "mold": "create:block/brass_block",
+    "heart": "minecraft:block/redstone_block",
+    "particle": "create:block/brass_casing"
+  },
+  "elements": [
+    {
+      "name": "mold_x",
+      "from": [
+        3,
+        5,
+        6
+      ],
+      "to": [
+        13,
+        7,
+        10
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3,
+            9,
+            13,
+            11
+          ],
+          "texture": "#mold"
+        },
+        "south": {
+          "uv": [
+            3,
+            9,
+            13,
+            11
+          ],
+          "texture": "#mold"
+        },
+        "west": {
+          "uv": [
+            6,
+            9,
+            10,
+            11
+          ],
+          "texture": "#mold"
+        },
+        "east": {
+          "uv": [
+            6,
+            9,
+            10,
+            11
+          ],
+          "texture": "#mold"
+        },
+        "up": {
+          "uv": [
+            3,
+            6,
+            13,
+            10
+          ],
+          "texture": "#mold"
+        },
+        "down": {
+          "uv": [
+            3,
+            6,
+            13,
+            10
+          ],
+          "texture": "#mold"
+        }
+      }
+    },
+    {
+      "name": "mold_z",
+      "from": [
+        6,
+        5,
+        3
+      ],
+      "to": [
+        10,
+        7,
+        13
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            9,
+            10,
+            11
+          ],
+          "texture": "#mold"
+        },
+        "south": {
+          "uv": [
+            6,
+            9,
+            10,
+            11
+          ],
+          "texture": "#mold"
+        },
+        "west": {
+          "uv": [
+            3,
+            9,
+            13,
+            11
+          ],
+          "texture": "#mold"
+        },
+        "east": {
+          "uv": [
+            3,
+            9,
+            13,
+            11
+          ],
+          "texture": "#mold"
+        },
+        "up": {
+          "uv": [
+            6,
+            3,
+            10,
+            13
+          ],
+          "texture": "#mold"
+        },
+        "down": {
+          "uv": [
+            6,
+            3,
+            10,
+            13
+          ],
+          "texture": "#mold"
+        }
+      }
+    }
+  ]
+}

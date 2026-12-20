@@ -1,0 +1,28 @@
+{
+  "type": "createmorehearts:heart_forging",
+  "min_forge": 1,
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "createmorehearts:copper_heart"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:iron_ingot"
+      },
+      "count": 4
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:golden_carrot"
+      },
+      "count": 1
+    }
+  ],
+  "processing_time": 160,
+  "result": {
+    "item": "createmorehearts:iron_heart"
+  }
+}

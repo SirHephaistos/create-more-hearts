@@ -1,0 +1,81 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "casing": "minecraft:block/netherite_block",
+    "ring": "minecraft:block/crying_obsidian",
+    "inner": "minecraft:block/gold_block",
+    "heart": "minecraft:block/amethyst_block",
+    "particle": "minecraft:block/netherite_block"
+  },
+  "elements": [
+    {
+      "name": "heart",
+      "from": [
+        6.5,
+        9.5,
+        6.5
+      ],
+      "to": [
+        9.5,
+        12.5,
+        9.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            3.5,
+            9.5,
+            6.5
+          ],
+          "texture": "#heart"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            3.5,
+            9.5,
+            6.5
+          ],
+          "texture": "#heart"
+        },
+        "west": {
+          "uv": [
+            6.5,
+            3.5,
+            9.5,
+            6.5
+          ],
+          "texture": "#heart"
+        },
+        "east": {
+          "uv": [
+            6.5,
+            3.5,
+            9.5,
+            6.5
+          ],
+          "texture": "#heart"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            6.5,
+            9.5,
+            9.5
+          ],
+          "texture": "#heart"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            6.5,
+            9.5,
+            9.5
+          ],
+          "texture": "#heart"
+        }
+      }
+    }
+  ]
+}

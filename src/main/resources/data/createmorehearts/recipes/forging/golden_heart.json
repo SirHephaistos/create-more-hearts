@@ -1,0 +1,28 @@
+{
+  "type": "createmorehearts:heart_forging",
+  "min_forge": 1,
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "createmorehearts:iron_heart"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:golden_apple"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "create:golden_sheet"
+      },
+      "count": 2
+    }
+  ],
+  "processing_time": 200,
+  "result": {
+    "item": "createmorehearts:golden_heart"
+  }
+}

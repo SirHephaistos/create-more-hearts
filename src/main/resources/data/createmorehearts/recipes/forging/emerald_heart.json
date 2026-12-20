@@ -1,0 +1,28 @@
+{
+  "type": "createmorehearts:heart_forging",
+  "min_forge": 2,
+  "ingredients": [
+    {
+      "ingredient": {
+        "item": "createmorehearts:brass_heart"
+      },
+      "count": 1
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:emerald"
+      },
+      "count": 2
+    },
+    {
+      "ingredient": {
+        "item": "minecraft:honey_bottle"
+      },
+      "count": 1
+    }
+  ],
+  "processing_time": 400,
+  "result": {
+    "item": "createmorehearts:emerald_heart"
+  }
+}
