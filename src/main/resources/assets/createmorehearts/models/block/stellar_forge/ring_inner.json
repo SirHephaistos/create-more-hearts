@@ -1,288 +1,735 @@
 {
-  "parent": "minecraft:block/block",
-  "textures": {
-    "casing": "minecraft:block/netherite_block",
-    "ring": "minecraft:block/crying_obsidian",
-    "inner": "minecraft:block/gold_block",
-    "heart": "minecraft:block/amethyst_block",
-    "particle": "minecraft:block/netherite_block"
-  },
-  "elements": [
-    {
-      "name": "ri_n",
-      "from": [
-        4,
-        13,
-        4
-      ],
-      "to": [
-        12,
-        14,
-        5
-      ],
-      "faces": {
-        "north": {
-          "uv": [
-            4,
-            2,
-            12,
-            3
-          ],
-          "texture": "#inner"
-        },
-        "south": {
-          "uv": [
-            4,
-            2,
-            12,
-            3
-          ],
-          "texture": "#inner"
-        },
-        "west": {
-          "uv": [
-            4,
-            2,
-            5,
-            3
-          ],
-          "texture": "#inner"
-        },
-        "east": {
-          "uv": [
-            11,
-            2,
-            12,
-            3
-          ],
-          "texture": "#inner"
-        },
-        "up": {
-          "uv": [
-            4,
-            4,
-            12,
-            5
-          ],
-          "texture": "#inner"
-        },
-        "down": {
-          "uv": [
-            4,
-            11,
-            12,
-            12
-          ],
-          "texture": "#inner"
-        }
-      }
+ "credit": "Create More Hearts",
+ "textures": {
+  "rings": "createmorehearts:block/stellar_forge/rings",
+  "particle": "createmorehearts:block/stellar_forge/rings"
+ },
+ "elements": [
+  {
+   "name": "hoop_top",
+   "from": [
+    6.75,
+    14.25,
+    7.5
+   ],
+   "to": [
+    9.25,
+    15.0,
+    8.5
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      13.5,
+      0.0,
+      16.0,
+      0.75
+     ],
+     "texture": "#rings"
     },
-    {
-      "name": "ri_s",
-      "from": [
-        4,
-        13,
-        11
-      ],
-      "to": [
-        12,
-        14,
-        12
-      ],
-      "faces": {
-        "north": {
-          "uv": [
-            4,
-            2,
-            12,
-            3
-          ],
-          "texture": "#inner"
-        },
-        "south": {
-          "uv": [
-            4,
-            2,
-            12,
-            3
-          ],
-          "texture": "#inner"
-        },
-        "west": {
-          "uv": [
-            11,
-            2,
-            12,
-            3
-          ],
-          "texture": "#inner"
-        },
-        "east": {
-          "uv": [
-            4,
-            2,
-            5,
-            3
-          ],
-          "texture": "#inner"
-        },
-        "up": {
-          "uv": [
-            4,
-            11,
-            12,
-            12
-          ],
-          "texture": "#inner"
-        },
-        "down": {
-          "uv": [
-            4,
-            4,
-            12,
-            5
-          ],
-          "texture": "#inner"
-        }
-      }
+    "south": {
+     "uv": [
+      13.5,
+      0.0,
+      16.0,
+      0.75
+     ],
+     "texture": "#rings"
     },
-    {
-      "name": "ri_w",
-      "from": [
-        4,
-        13,
-        5
-      ],
-      "to": [
-        5,
-        14,
-        11
-      ],
-      "faces": {
-        "north": {
-          "uv": [
-            11,
-            2,
-            12,
-            3
-          ],
-          "texture": "#inner"
-        },
-        "south": {
-          "uv": [
-            4,
-            2,
-            5,
-            3
-          ],
-          "texture": "#inner"
-        },
-        "west": {
-          "uv": [
-            5,
-            2,
-            11,
-            3
-          ],
-          "texture": "#inner"
-        },
-        "east": {
-          "uv": [
-            5,
-            2,
-            11,
-            3
-          ],
-          "texture": "#inner"
-        },
-        "up": {
-          "uv": [
-            4,
-            5,
-            5,
-            11
-          ],
-          "texture": "#inner"
-        },
-        "down": {
-          "uv": [
-            4,
-            5,
-            5,
-            11
-          ],
-          "texture": "#inner"
-        }
-      }
+    "west": {
+     "uv": [
+      9.5,
+      8.0,
+      10.5,
+      8.75
+     ],
+     "texture": "#rings"
     },
-    {
-      "name": "ri_e",
-      "from": [
-        11,
-        13,
-        5
-      ],
-      "to": [
-        12,
-        14,
-        11
-      ],
-      "faces": {
-        "north": {
-          "uv": [
-            4,
-            2,
-            5,
-            3
-          ],
-          "texture": "#inner"
-        },
-        "south": {
-          "uv": [
-            11,
-            2,
-            12,
-            3
-          ],
-          "texture": "#inner"
-        },
-        "west": {
-          "uv": [
-            5,
-            2,
-            11,
-            3
-          ],
-          "texture": "#inner"
-        },
-        "east": {
-          "uv": [
-            5,
-            2,
-            11,
-            3
-          ],
-          "texture": "#inner"
-        },
-        "up": {
-          "uv": [
-            11,
-            5,
-            12,
-            11
-          ],
-          "texture": "#inner"
-        },
-        "down": {
-          "uv": [
-            11,
-            5,
-            12,
-            11
-          ],
-          "texture": "#inner"
-        }
-      }
+    "east": {
+     "uv": [
+      9.5,
+      8.0,
+      10.5,
+      8.75
+     ],
+     "texture": "#rings"
+    },
+    "up": {
+     "uv": [
+      4.75,
+      0.0,
+      7.25,
+      1.0
+     ],
+     "texture": "#rings"
+    },
+    "down": {
+     "uv": [
+      4.75,
+      0.0,
+      7.25,
+      1.0
+     ],
+     "texture": "#rings"
     }
-  ]
+   }
+  },
+  {
+   "name": "hoop_bottom",
+   "from": [
+    6.75,
+    8.5,
+    7.5
+   ],
+   "to": [
+    9.25,
+    9.25,
+    8.5
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      13.5,
+      0.0,
+      16.0,
+      0.75
+     ],
+     "texture": "#rings"
+    },
+    "south": {
+     "uv": [
+      13.5,
+      0.0,
+      16.0,
+      0.75
+     ],
+     "texture": "#rings"
+    },
+    "west": {
+     "uv": [
+      9.5,
+      8.0,
+      10.5,
+      8.75
+     ],
+     "texture": "#rings"
+    },
+    "east": {
+     "uv": [
+      9.5,
+      8.0,
+      10.5,
+      8.75
+     ],
+     "texture": "#rings"
+    },
+    "up": {
+     "uv": [
+      4.75,
+      0.0,
+      7.25,
+      1.0
+     ],
+     "texture": "#rings"
+    },
+    "down": {
+     "uv": [
+      4.75,
+      0.0,
+      7.25,
+      1.0
+     ],
+     "texture": "#rings"
+    }
+   }
+  },
+  {
+   "name": "hoop_w",
+   "from": [
+    4.75,
+    10.5,
+    7.5
+   ],
+   "to": [
+    5.5,
+    13.0,
+    8.5
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1.75,
+      0.0,
+      2.5,
+      2.5
+     ],
+     "texture": "#rings"
+    },
+    "south": {
+     "uv": [
+      1.75,
+      0.0,
+      2.5,
+      2.5
+     ],
+     "texture": "#rings"
+    },
+    "west": {
+     "uv": [
+      0.75,
+      0.0,
+      1.75,
+      2.5
+     ],
+     "texture": "#rings"
+    },
+    "east": {
+     "uv": [
+      0.75,
+      0.0,
+      1.75,
+      2.5
+     ],
+     "texture": "#rings"
+    },
+    "up": {
+     "uv": [
+      9.75,
+      0.0,
+      10.5,
+      1.0
+     ],
+     "texture": "#rings"
+    },
+    "down": {
+     "uv": [
+      9.75,
+      0.0,
+      10.5,
+      1.0
+     ],
+     "texture": "#rings"
+    }
+   }
+  },
+  {
+   "name": "hoop_e",
+   "from": [
+    10.5,
+    10.5,
+    7.5
+   ],
+   "to": [
+    11.25,
+    13.0,
+    8.5
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1.75,
+      0.0,
+      2.5,
+      2.5
+     ],
+     "texture": "#rings"
+    },
+    "south": {
+     "uv": [
+      1.75,
+      0.0,
+      2.5,
+      2.5
+     ],
+     "texture": "#rings"
+    },
+    "west": {
+     "uv": [
+      0.75,
+      0.0,
+      1.75,
+      2.5
+     ],
+     "texture": "#rings"
+    },
+    "east": {
+     "uv": [
+      0.75,
+      0.0,
+      1.75,
+      2.5
+     ],
+     "texture": "#rings"
+    },
+    "up": {
+     "uv": [
+      9.75,
+      0.0,
+      10.5,
+      1.0
+     ],
+     "texture": "#rings"
+    },
+    "down": {
+     "uv": [
+      9.75,
+      0.0,
+      10.5,
+      1.0
+     ],
+     "texture": "#rings"
+    }
+   }
+  },
+  {
+   "name": "hoop_tl",
+   "from": [
+    6.5,
+    14.25,
+    7.625
+   ],
+   "to": [
+    9.5,
+    15.0,
+    8.375
+   ],
+   "rotation": {
+    "angle": 45,
+    "axis": "z",
+    "origin": [
+     8,
+     11.75,
+     8
+    ]
+   },
+   "faces": {
+    "north": {
+     "uv": [
+      10.5,
+      0.0,
+      13.5,
+      0.75
+     ],
+     "texture": "#rings"
+    },
+    "south": {
+     "uv": [
+      10.5,
+      0.0,
+      13.5,
+      0.75
+     ],
+     "texture": "#rings"
+    },
+    "west": {
+     "uv": [
+      10.5,
+      8.0,
+      11.25,
+      8.75
+     ],
+     "texture": "#rings"
+    },
+    "east": {
+     "uv": [
+      10.5,
+      8.0,
+      11.25,
+      8.75
+     ],
+     "texture": "#rings"
+    },
+    "up": {
+     "uv": [
+      10.5,
+      0.0,
+      13.5,
+      0.75
+     ],
+     "texture": "#rings"
+    },
+    "down": {
+     "uv": [
+      10.5,
+      0.0,
+      13.5,
+      0.75
+     ],
+     "texture": "#rings"
+    }
+   }
+  },
+  {
+   "name": "hoop_tr",
+   "from": [
+    6.5,
+    14.25,
+    7.625
+   ],
+   "to": [
+    9.5,
+    15.0,
+    8.375
+   ],
+   "rotation": {
+    "angle": -45,
+    "axis": "z",
+    "origin": [
+     8,
+     11.75,
+     8
+    ]
+   },
+   "faces": {
+    "north": {
+     "uv": [
+      10.5,
+      0.0,
+      13.5,
+      0.75
+     ],
+     "texture": "#rings"
+    },
+    "south": {
+     "uv": [
+      10.5,
+      0.0,
+      13.5,
+      0.75
+     ],
+     "texture": "#rings"
+    },
+    "west": {
+     "uv": [
+      10.5,
+      8.0,
+      11.25,
+      8.75
+     ],
+     "texture": "#rings"
+    },
+    "east": {
+     "uv": [
+      10.5,
+      8.0,
+      11.25,
+      8.75
+     ],
+     "texture": "#rings"
+    },
+    "up": {
+     "uv": [
+      10.5,
+      0.0,
+      13.5,
+      0.75
+     ],
+     "texture": "#rings"
+    },
+    "down": {
+     "uv": [
+      10.5,
+      0.0,
+      13.5,
+      0.75
+     ],
+     "texture": "#rings"
+    }
+   }
+  },
+  {
+   "name": "hoop_bl",
+   "from": [
+    6.5,
+    8.5,
+    7.625
+   ],
+   "to": [
+    9.5,
+    9.25,
+    8.375
+   ],
+   "rotation": {
+    "angle": -45,
+    "axis": "z",
+    "origin": [
+     8,
+     11.75,
+     8
+    ]
+   },
+   "faces": {
+    "north": {
+     "uv": [
+      10.5,
+      0.0,
+      13.5,
+      0.75
+     ],
+     "texture": "#rings"
+    },
+    "south": {
+     "uv": [
+      10.5,
+      0.0,
+      13.5,
+      0.75
+     ],
+     "texture": "#rings"
+    },
+    "west": {
+     "uv": [
+      10.5,
+      8.0,
+      11.25,
+      8.75
+     ],
+     "texture": "#rings"
+    },
+    "east": {
+     "uv": [
+      10.5,
+      8.0,
+      11.25,
+      8.75
+     ],
+     "texture": "#rings"
+    },
+    "up": {
+     "uv": [
+      10.5,
+      0.0,
+      13.5,
+      0.75
+     ],
+     "texture": "#rings"
+    },
+    "down": {
+     "uv": [
+      10.5,
+      0.0,
+      13.5,
+      0.75
+     ],
+     "texture": "#rings"
+    }
+   }
+  },
+  {
+   "name": "hoop_br",
+   "from": [
+    6.5,
+    8.5,
+    7.625
+   ],
+   "to": [
+    9.5,
+    9.25,
+    8.375
+   ],
+   "rotation": {
+    "angle": 45,
+    "axis": "z",
+    "origin": [
+     8,
+     11.75,
+     8
+    ]
+   },
+   "faces": {
+    "north": {
+     "uv": [
+      10.5,
+      0.0,
+      13.5,
+      0.75
+     ],
+     "texture": "#rings"
+    },
+    "south": {
+     "uv": [
+      10.5,
+      0.0,
+      13.5,
+      0.75
+     ],
+     "texture": "#rings"
+    },
+    "west": {
+     "uv": [
+      10.5,
+      8.0,
+      11.25,
+      8.75
+     ],
+     "texture": "#rings"
+    },
+    "east": {
+     "uv": [
+      10.5,
+      8.0,
+      11.25,
+      8.75
+     ],
+     "texture": "#rings"
+    },
+    "up": {
+     "uv": [
+      10.5,
+      0.0,
+      13.5,
+      0.75
+     ],
+     "texture": "#rings"
+    },
+    "down": {
+     "uv": [
+      10.5,
+      0.0,
+      13.5,
+      0.75
+     ],
+     "texture": "#rings"
+    }
+   }
+  },
+  {
+   "name": "hoop_gem_w",
+   "from": [
+    4.5,
+    11.25,
+    7.25
+   ],
+   "to": [
+    5.5,
+    12.25,
+    8.75
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      8.75,
+      0.0,
+      9.75,
+      1.0
+     ],
+     "texture": "#rings"
+    },
+    "south": {
+     "uv": [
+      8.75,
+      0.0,
+      9.75,
+      1.0
+     ],
+     "texture": "#rings"
+    },
+    "west": {
+     "uv": [
+      7.25,
+      0.0,
+      8.75,
+      1.0
+     ],
+     "texture": "#rings"
+    },
+    "east": {
+     "uv": [
+      7.25,
+      0.0,
+      8.75,
+      1.0
+     ],
+     "texture": "#rings"
+    },
+    "up": {
+     "uv": [
+      2.5,
+      0.0,
+      3.5,
+      1.5
+     ],
+     "texture": "#rings"
+    },
+    "down": {
+     "uv": [
+      2.5,
+      0.0,
+      3.5,
+      1.5
+     ],
+     "texture": "#rings"
+    }
+   }
+  },
+  {
+   "name": "hoop_gem_e",
+   "from": [
+    10.5,
+    11.25,
+    7.25
+   ],
+   "to": [
+    11.5,
+    12.25,
+    8.75
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      8.75,
+      0.0,
+      9.75,
+      1.0
+     ],
+     "texture": "#rings"
+    },
+    "south": {
+     "uv": [
+      8.75,
+      0.0,
+      9.75,
+      1.0
+     ],
+     "texture": "#rings"
+    },
+    "west": {
+     "uv": [
+      7.25,
+      0.0,
+      8.75,
+      1.0
+     ],
+     "texture": "#rings"
+    },
+    "east": {
+     "uv": [
+      7.25,
+      0.0,
+      8.75,
+      1.0
+     ],
+     "texture": "#rings"
+    },
+    "up": {
+     "uv": [
+      2.5,
+      0.0,
+      3.5,
+      1.5
+     ],
+     "texture": "#rings"
+    },
+    "down": {
+     "uv": [
+      2.5,
+      0.0,
+      3.5,
+      1.5
+     ],
+     "texture": "#rings"
+    }
+   }
+  }
+ ]
 }

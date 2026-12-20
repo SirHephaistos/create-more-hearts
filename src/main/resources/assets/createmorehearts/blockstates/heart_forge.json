@@ -1,7 +1,7 @@
 {
-  "variants": {
-    "": {
-      "model": "createmorehearts:block/heart_forge/block"
-    }
+ "variants": {
+  "": {
+   "model": "createmorehearts:block/heart_forge/block"
   }
+ }
 }
