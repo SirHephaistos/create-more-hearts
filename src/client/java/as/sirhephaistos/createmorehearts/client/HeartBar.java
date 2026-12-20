@@ -14,7 +14,7 @@ import net.minecraft.world.entity.player.Player;
 
 /**
  * One row of hearts for any max health. Each 20 HP band is a layer: layer 1 is vanilla red, layer k uses tier k-1's
- * colour from textures/gui/hearts.png (18x90: row = tier, full heart at x=0, half at x=9). A small "xN" shows the layer.
+ * colour from textures/gui/hearts.png (18x90: row = tier, full heart at x=0, half at x=9).
  * Poison, wither and freezing fall back to vanilla rendering.
  */
 public final class HeartBar {
@@ -77,16 +77,6 @@ public final class HeartBar {
 			g.blit(ICONS, px, py, 16, v, 9, 9);
 			boolean half = 2 * k + 1 == absorption;
 			g.blit(ICONS, px, py, half ? 169 : 160, v, 9, 9);
-		}
-
-		int layers = Mth.ceil(health / (float) LAYER_HP);
-		if (layers > 1) {
-			int color = layerColor(layers);
-			g.pose().pushPose();
-			g.pose().translate(x + 81, y + 2, 0);
-			g.pose().scale(0.75F, 0.75F, 1F);
-			g.drawString(Minecraft.getInstance().font, "x" + layers, 0, 0, color, true);
-			g.pose().popPose();
 		}
 	}
 
