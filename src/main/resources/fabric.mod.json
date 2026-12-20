@@ -10,7 +10,7 @@
 	"contact": {
 		"sources": "https://github.com/SirHephaistos/createmorehearts"
 	},
-	"license": ["MIT", "LicenseRef-All-Rights-Reserved-Assets"],
+	"license": ["MIT", "LicenseRef-Assets-No-License"],
 	"icon": "assets/createmorehearts/icon.png",
 	"environment": "*",
 	"entrypoints": {

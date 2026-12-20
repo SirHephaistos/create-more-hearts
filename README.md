@@ -12,4 +12,4 @@ A Fabric 1.20.1 Create addon: up to **100 bonus hearts** across 10 tiers, forged
 
 Requires Fabric API and Create (Fabric) 6. Build: `./gradlew build` (JDK 21, targets Java 17).
 
-License: code under MIT (`LICENSE`); art assets (textures, models, icons) All Rights Reserved (`LICENSE-ASSETS`).
+License: code under MIT (`LICENSE`); art assets (textures, models, icons) not licensed for reuse (`LICENSE-ASSETS`).
